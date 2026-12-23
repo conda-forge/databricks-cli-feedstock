@@ -1,5 +1,5 @@
 {% set name = "databricks-cli" %}
-{% set version = "1.32.0" %}
+{% set version = "1.33.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/databricks/cli/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: f3cd12de95b82a592915e12363f71628aee83c899d7c42bce8cb7df4bf911cbc
+    sha256: f55a23826e4bacc20e15e068a609fc0b64e58b34aaccea01cf828c3462978602
   - url: https://raw.githubusercontent.com/mattn/go-localereader/refs/heads/master/LICENSE  # [win]
     sha256: dceede03550621e65ec7b79fcba87cf6dbb9d31132a8ae71a8fe8ceec0af7da3  # [win]
     fn: LICENSE-go-localereader  # [win]
